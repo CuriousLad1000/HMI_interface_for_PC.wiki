@@ -1,3 +1,35 @@
-Welcome to the Wiki.
+Check out a few more images of the project!
 
-![](Resources/images/6731bab8c7ef8065782866eef224d636.png)
+
+### Table of contents
+
+1.  [PCB Design](./PCB)
+
+2.  [User Interface Design](./User-Interface)
+
+3.  [Device Gallery](./Device-Gallery)
+
+
+<br/>
+
+### Videos
+-----
+
+
+<br/>
+<br/>
+
+**Device in action part-1**
+
+<p align="Center">
+  <img src="/osama.tasneem/HMI_interface_for_PC/wiki/raw/Resources/videos/vid1.gif">
+</p>
+
+<br/>
+<br/>
+
+**Device in action part-2**
+
+<p align="Center">
+  <img src="/osama.tasneem/HMI_interface_for_PC/wiki/raw/Resources/videos/vid2.gif">
+</p>
