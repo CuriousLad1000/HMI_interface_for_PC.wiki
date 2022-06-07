@@ -126,10 +126,6 @@
 
 # 
 
- <a href="./Home">
+ <a href="./User-Interface">
   <img src="/osama.tasneem/Smart_Trashbin/wiki/raw/images/Back.png" align="left" width="50" height="50" >
-</a> 
-
- <a href="./Stage-3">
-  <img src="/osama.tasneem/Smart_Trashbin/wiki/raw//images/Next.png" align="right" width="50" height="50">
-</a> 
+ </a> 
