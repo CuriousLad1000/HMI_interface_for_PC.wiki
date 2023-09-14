@@ -22,7 +22,7 @@ Check out a few more images of the project!
 **Device in action part-1**
 
 <p align="Center">
-  <img src="/osama.tasneem/HMI_interface_for_PC/wiki/raw/Resources/videos/vid1.gif">
+  <img src="https://raw.githubusercontent.com/wiki/CuriousLad1000/HMI_interface_for_PC/Resources/videos/vid1.gif">
 </p>
 
 <br/>
@@ -31,5 +31,5 @@ Check out a few more images of the project!
 **Device in action part-2**
 
 <p align="Center">
-  <img src="/osama.tasneem/HMI_interface_for_PC/wiki/raw/Resources/videos/vid2.gif">
+  <img src="https://raw.githubusercontent.com/wiki/CuriousLad1000/HMI_interface_for_PC/Resources/videos/vid2.gif">
 </p>
