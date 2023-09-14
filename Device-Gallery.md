@@ -127,5 +127,5 @@
 # 
 
  <a href="./User-Interface">
-  <img src="/osama.tasneem/Smart_Trashbin/wiki/raw/images/Back.png" align="left" width="50" height="50" >
+  <img src="./images/Back.png" align="left" width="50" height="50" >
  </a> 
