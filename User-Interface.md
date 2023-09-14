@@ -50,9 +50,9 @@
 # 
 
  <a href="./PCB">
-  <img src="./images/Back.png" align="left" width="50" height="50" >
+  <img src="./Resources/images/Back.png" align="left" width="50" height="50" >
  </a> 
 
  <a href="./Device-Gallery">
-  <img src="./images/Next.png" align="right" width="50" height="50">
+  <img src="./Resources/images/Next.png" align="right" width="50" height="50">
  </a> 
