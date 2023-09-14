@@ -33,9 +33,9 @@ Used Eagle to prepare two boards One holds the main board and other one is for p
 # 
 
  <a href="./Home">
-  <img src="./Resource/images/Back.png" align="left" width="50" height="50" >
+  <img src="./Resources/images/Back.png" align="left" width="50" height="50" >
 </a> 
 
  <a href="./User-Interface">
-  <img src="./Resource/images/Next.png" align="right" width="50" height="50">
+  <img src="./Resources/images/Next.png" align="right" width="50" height="50">
 </a> 
