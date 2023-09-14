@@ -50,9 +50,9 @@
 # 
 
  <a href="./PCB">
-  <img src="/osama.tasneem/Smart_Trashbin/wiki/raw/images/Back.png" align="left" width="50" height="50" >
+  <img src="./images/Back.png" align="left" width="50" height="50" >
  </a> 
 
  <a href="./Device-Gallery">
-  <img src="/osama.tasneem/Smart_Trashbin/wiki/raw//images/Next.png" align="right" width="50" height="50">
+  <img src="./images/Next.png" align="right" width="50" height="50">
  </a> 
